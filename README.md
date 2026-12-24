@@ -9,6 +9,8 @@ https://github.com/user-attachments/assets/ffcd165b-9f6e-4fda-a417-be2354bedf0b
 > 🗺️ **[Roadmap](ROADMAP.md)**: what's coming next · lo que viene
 >
 > 🎮 **[itch.io](https://jmgames9.itch.io/platform-shooter)**: also here · también aquí
+>
+> 🕹️ **Ports:** **PSP** (this repo) · **[Nintendo 3DS](https://github.com/jmgamer1199/platform-shooter-3ds)** · **[Nintendo DS](https://github.com/jmgamer1199/platform-shooter-nds)**
 
 Native PlayStation Portable port of **platform-shooter**, a platform game
 by **jmgamer1199**, first made with GameMaker in 2017. Written in C for the
@@ -21,9 +23,8 @@ and PSP-3000** and on the PPSSPP emulator, at 60 FPS.
 > **Other** ([other]). The form asks for what is needed, like your PSP
 > model (or emulator) and the version of the game.
 
-> **Alpha version.** The icon and background shown in the PSP menu and the
-> button symbols are provisional. This repository only has the files to
-> play (no source code).
+> **Alpha version.** Some assets (such as the button symbols
+> and the pause gear icon) are still provisional.
 
 > **Homebrew.** platform-shooter is unofficial homebrew: a free game, not
 > made, licensed or endorsed by Sony. PlayStation and PSP are trademarks of
@@ -112,7 +113,7 @@ can move too: OPTIONS > CONTROLS.
 How to make packs, levels and rules, add languages or change the font:
 `MODDING.txt` inside the game folder.
 
-## The original game and what was made with AI (Claude Opus 5.5)
+## The original game and what was made with AI
 
 **From the original game**, made by jmgamer1199 in 2017 with GameMaker:
 all the 2017 pictures (the player, the enemies, the wheel, the flag, the
@@ -126,39 +127,41 @@ picture.
 
 **Pixel art** by [Nebura Noctis](https://deluxe-torte-5e3896.netlify.app/):
 since 0.6.0, the game's own look. The player (standing and shooting), the
-walking enemy, the wheel, the flag, the bullet, the menu button, the
-level 1 background, the black menu background and the grass of the ground.
+walking enemy, the shooting demon enemy (idle and shooting), the wheel, the
+flag, the bullet, the muzzle flash and impact sparks, the PSP menu icon and
+background, the menu button, the level 1 background, the title screen
+background, the black menu background and the grass of the ground.
 
-**Made with Claude (Opus 5.5) for the PSP port**, directed by jmgamer1199:
+**Made with Claude (Opus 5.5) and Antigravity (Gemini 4 Neon) for the PSP port**, directed by jmgamer1199:
 - all the code of the port: the game rewritten in C for the PSP from the
-  original GameMaker code, plus its tools and tests;
+  original GameMaker code, the redesigned menus, the Wi-Fi updater, plus
+  its tools and tests;
 - level 6 and the shooting;
 - the texture packs, the levels in files and drawn as maps, the enemies
   of the packs (built from pieces), the characters (NPCs) and dialogs of
-  the packs, the rules and the warnings;
+  the packs, puzzles, custom objects, event rules and warnings;
 - the languages and their texts (menus, tutorials and title screen
   phrases), the debug mode and the 60 FPS drawing;
-- the provisional pictures: the icon and background of the PSP menu, the
-  button symbols, the icon of the template pack and the new buttons drawn
-  on the menus (the gear and TEXTURE PACKS). The menu backgrounds are the
-  original ones, with their painted text removed;
-- the sample packs (sample_temple and sample_fortress): their
-  levels, characters, enemies, texts, pictures, sounds and music;
+- the provisional pictures: the button symbols,
+  the icon of the template pack and the gear icon;
+- the sample packs: their levels, characters, enemies, texts, pictures,
+  sounds and music;
 - these documents.
 
 **From others**: the Lilita One font (Juan Montoreano, SIL Open Font
-License) and the free software in `THIRD_PARTY_LICENSES.txt`.
+License) and the free software in `game/THIRD_PARTY_LICENSES.txt`.
 
 ## License
 
-platform-shooter © 2017-2026 jmgamer1199, licensed under
-[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (see
-`LICENSE`): you can play it, share it and change it (packs, levels,
-translations...), as long as you give credit to jmgamer1199 and say what
-you changed, and you can't sell it or use it for commercial purposes.
+platform-shooter © 2017-2026 **jmgamer1199**:
 
-The third party software and the font keep their own licenses:
-`THIRD_PARTY_LICENSES.txt` and `font/LICENSE.txt` inside the game folder.
+- **Game artwork, levels, sounds, texts and sample packs**: licensed under
+  [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (see
+  [LICENSE-ASSETS](LICENSE-ASSETS)). You can play it, share it and make
+  mods/packs/translations as long as you give credit to **jmgamer1199** and
+  say what you changed, without commercial use.
+- **Third-party software and font** keep their own licenses:
+  `game/THIRD_PARTY_LICENSES.txt` and `game/font/LICENSE.txt`.
 
 ---
 
@@ -175,9 +178,9 @@ PSP-2000 y PSP-3000** y en el emulador PPSSPP, a 60 FPS.
 > **Other** ([other]). El formulario pide lo necesario, como tu modelo de
 > PSP (o emulador) y la versión del juego.
 
-> **Versión alfa.** El icono y el fondo del menú de la PSP y los símbolos
-> de los botones son provisionales. Este repositorio solo tiene los
-> archivos para jugar (no el código fuente).
+> **Versión alfa.** Algunos gráficos (como los símbolos de
+> los botones y el engranaje de la pausa) siguen siendo
+> provisionales.
 
 > **Homebrew.** platform-shooter es homebrew no oficial: un juego gratuito,
 > que no está hecho, licenciado ni respaldado por Sony. PlayStation y PSP
@@ -272,7 +275,7 @@ también puede mover: OPCIONES > CONTROLES.
 Cómo hacer paquetes, niveles y reglas, añadir idiomas o cambiar la fuente:
 `MODDING.txt` en la carpeta del juego.
 
-### El juego original y lo que se ha hecho con IA (Claude Opus 5.5)
+### El juego original y lo que se ha hecho con IA
 
 **Del juego original**, hecho por jmgamer1199 en 2017 con GameMaker: todos
 los dibujos de 2017 (el jugador, los enemigos, la rueda, la bandera, las
@@ -285,39 +288,40 @@ suelo y las plataformas usan, de momento, el dibujo de pared original.
 
 **Pixel art** de [Nebura Noctis](https://deluxe-torte-5e3896.netlify.app/):
 desde la 0.6.0, el aspecto propio del juego. El jugador (quieto y
-disparando), el enemigo que camina, la rueda, la bandera, la bala, el botón
-de los menús, el fondo del nivel 1, el fondo negro de los menús y el césped
-del suelo.
+disparando), el enemigo que camina, el demonio que dispara (quieto y
+disparando), la rueda, la bandera, la bala, el fogonazo y las chispas de
+disparo, el icono y el fondo del menú de la PSP, el botón de los menús, el
+fondo del nivel 1, el fondo de la portada, el fondo negro de los menús y el
+césped del suelo.
 
-**Hecho con Claude (Opus 5.5) para el port de PSP**, bajo la dirección de jmgamer1199:
+**Hecho con Claude (Opus 5.5) y Antigravity (Gemini 4 Neon) para el port de PSP**, bajo la dirección de jmgamer1199:
 - todo el código del port: el juego reescrito en C para la PSP a partir
-  del código original de GameMaker, y sus herramientas y pruebas;
+  del código original de GameMaker, los menús rediseñados, el actualizador
+  por Wi-Fi y sus herramientas y pruebas;
 - el nivel 6 y el disparo;
 - los paquetes de texturas, los niveles en archivos y dibujados como
   mapa, los enemigos de los paquetes (montados con piezas), los
-  personajes (NPC) y diálogos de los paquetes, las reglas y
-  los avisos;
+  personajes (NPC) y diálogos de los paquetes, puzles, objetos
+  personalizados, reglas de eventos y avisos;
 - los idiomas y sus textos (menús, tutoriales y frases de la pantalla de
   inicio), el modo debug y el dibujado a 60 FPS;
-- los dibujos provisionales: el icono y el fondo del menú de la PSP, los
-  símbolos de los botones, el icono del paquete plantilla y los botones
-  nuevos dibujados en los menús (el engranaje y PAQUETES DE TEXTURAS). Los
-  fondos de los menús son los originales, con su texto pintado borrado;
-- los paquetes de ejemplo (sample_temple y sample_fortress): sus
-  niveles, personajes, enemigos, textos, dibujos, sonidos y música;
+- los dibujos provisionales: los símbolos de
+  los botones, el icono del paquete plantilla y el engranaje;
+- los paquetes de ejemplo: sus niveles, personajes, enemigos, textos,
+  dibujos, sonidos y música;
 - estos documentos.
 
 **De otros**: la fuente Lilita One (Juan Montoreano, SIL Open Font
-License) y el software libre de `THIRD_PARTY_LICENSES.txt`.
+License) y el software libre de `game/THIRD_PARTY_LICENSES.txt`.
 
 ### Licencia
 
-platform-shooter © 2017-2026 jmgamer1199, con licencia
-[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es) (ver
-`LICENSE`): puedes jugarlo, compartirlo y cambiarlo (paquetes, niveles,
-traducciones...), siempre que digas que es de jmgamer1199 y qué cambiaste,
-y no puedes venderlo ni usarlo con fines comerciales.
+platform-shooter © 2017-2026 **jmgamer1199**:
 
-El software de terceros y la fuente mantienen sus propias licencias:
-`THIRD_PARTY_LICENSES.txt` y `font/LICENSE.txt` dentro de la carpeta del
-juego.
+- **Arte, niveles, sonidos, textos y paquetes de ejemplo**: bajo licencia
+  [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es)
+  (ver [LICENSE-ASSETS](LICENSE-ASSETS)). Puedes jugarlo, compartirlo y
+  hacer mods/paquetes/traducciones siempre que des crédito a
+  **jmgamer1199** e indiques qué cambiaste, sin uso comercial.
+- **El software de terceros y la fuente** mantienen sus propias licencias:
+  `game/THIRD_PARTY_LICENSES.txt` y `game/font/LICENSE.txt`.

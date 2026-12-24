@@ -1,5 +1,144 @@
 # Changelog / Cambios
 
+## 0.7.0-alpha
+
+**English**
+
+New:
+
+- Improved jump, fall and movement across the whole game: faster fall,
+  short jump on a tap (full height when held), a small margin at platform
+  edges and when pressing jump just before landing, and smooth start and
+  stop.
+- More audiovisual feedback (only seen and heard; gameplay stays the same):
+  gun flash, hit sparks, brief camera shake, enemies flashing white when
+  hit with a small life bar on damaged enemies, red screen edges on hurt,
+  white flash on finishing a level, gentle bobbing on coins, keys and
+  extra lives, and 17 provisional sound effects (replaceable by packs).
+- Puzzles and mazes for packs (`game_version = 0.7.0`, English keys only):
+  - pushable boxes (`=`) that fall into one-square holes;
+  - pressure plates (`_`) active while the player or a box rests on them;
+  - switches in order (`switch_order`);
+  - linked doors (`@`) in pairs that teleport the player with △;
+  - dark levels (`dark = yes`, `light = N`) with a circle of light around
+    the player.
+- Pack rules (`events.txt`): "when -> if -> do" rules with events,
+  conditions, actions, variables, timers, areas and conversation events
+  (`!name`), so packs can build riddles, custom mechanics (such as a double
+  jump) and puzzles.
+- Editable original player and enemies (`objects/player.txt`, `enemy.txt`,
+  `shooter.txt`, `wheel.txt`).
+- Custom pack-defined object types (`objects/<name>/object.txt`): springs,
+  hazards, collectibles, interactive objects (△), shootable/breakable
+  targets, pushable blocks or props, combinable with `events.txt`.
+- Redesigned menus and interface: new illustrated Title Screen (*Portada*,
+  `gui/title/background.png`) with animated 60 FPS transition into the Main
+  Menu (`PLAY`, `EXTRAS`, `OPTIONS`, `CREDITS`), 2-column Options menu, Extras
+  cards with proportional scrollbar, and blurred gameplay Pause background.
+- Built-in Wi-Fi auto-updater (`OPTIONS -> UPDATE`) to download and install new
+  PSP releases directly on the console.
+- New official pixel art by Nebura Noctis: PSP XMB icon (`ICON0.PNG`) and
+  background (`PIC1.PNG`), Title Screen illustration, muzzle flash and impact
+  sparks, and the demon shooting enemy (4 directional/shooting sprites,
+  taller than the player) with its own red-orange fireball and impact sparks.
+- Shooting enemy polish: starts levels facing the player, fires every 1.5 s,
+  and never shoots at the player when facing away; the player starts each
+  level facing the goal flag.
+- Two new sample packs made with AI (examples only, not part of the
+  original game): *The ruins* and *The labyrinth*, showing the 0.7.0
+  features in 7 languages. The 0.6.0 sample packs are replaced.
+
+Optimizations:
+
+- Faster startup for provisional sound generation.
+- Faster pack checking: textures checked from folder listings instead of
+  opening each file on the Memory Stick.
+
+Fixed bugs:
+
+- Fixed the brief black or old-frame flash that could appear on real PSP
+  hardware after changing resource packs (`gu_list` display list is now on
+  its own 64-byte cache lines).
+- A boss's health bar now appears as soon as it is hurt from far away, and
+  another boss's bar shows once the first one is defeated.
+- Pack check and robustness fixes: broken pictures with new folder names
+  fall back to the old name in the same pack, folders with many files sort
+  before trimming, `config.txt` and `stats.txt` with a UTF-8 BOM load
+  cleanly, and packs with only music or texts are no longer warned as
+  empty.
+
+**Español**
+
+Novedades:
+
+- Salto, caída y movimiento mejorados en todo el juego: caída más rápida,
+  salto corto con un toque (altura completa manteniéndolo), un pequeño
+  margen en los bordes de las plataformas y al pulsar justo antes de
+  aterrizar, y arranque y frenada suaves.
+- Más respuesta visual y sonora (solo se ve y se oye; el juego sigue
+  jugándose igual): destello al disparar, chispas de impacto, leve
+  sacudida de cámara, destello blanco al golpear enemigos con una pequeña
+  barra de vida en los dañados, bordes rojos al recibir daño, destello
+  blanco al pasar de nivel, suave balanceo en monedas, llaves y vidas
+  extra, y 17 efectos de sonido provisionales (reemplazables por paquetes).
+- Puzles y laberintos para paquetes (`game_version = 0.7.0`, claves solo
+  en inglés):
+  - cajas empujables (`=`) que caen en huecos de una casilla;
+  - placas de presión (`_`) activas mientras el jugador o una caja está
+    encima;
+  - interruptores en orden (`switch_order`);
+  - puertas conectadas (`@`) por parejas que teletransportan al jugador
+    con △;
+  - niveles oscuros (`dark = yes`, `light = N`) con un círculo de luz
+    alrededor del jugador.
+- Reglas de paquetes (`events.txt`): reglas "cuando -> si -> haz" con
+  sucesos, condiciones, acciones, variables, temporizadores, áreas y
+  sucesos de conversación (`!nombre`) para crear acertijos, mecánicas
+  propias (como doble salto) y puzles.
+- Jugador y enemigos originales editables (`objects/player.txt`,
+  `enemy.txt`, `shooter.txt`, `wheel.txt`).
+- Objetos nuevos de cualquier tipo definidos por los paquetes
+  (`objects/<nombre>/object.txt`): muelles, trampas, coleccionables,
+  objetos interactivos (△), dianas o bloques rompibles al disparar,
+  objetos empujables o adornos, combinables con `events.txt`.
+- Menús e interfaz rediseñados: nueva Portada ilustrada
+  (`gui/title/background.png`) con transición animada a 60 FPS hacia el
+  Menú Principal (`¡JUGAR!`, `EXTRAS`, `OPCIONES`, `CRÉDITOS`), Opciones en
+  2 columnas, tarjetas en Extras con barra de desplazamiento proporcional y
+  Pausa con fondo de juego desenfocado.
+- Actualizador automático por Wi-Fi integrado (`OPCIONES -> ACTUALIZAR`) para
+  descargar e instalar nuevas versiones directamente desde la PSP.
+- Nuevo pixel art oficial de Nebura Noctis: icono (`ICON0.PNG`) y fondo
+  (`PIC1.PNG`) del menú XMB de la PSP, ilustración de la Portada, fogonazo y
+  chispas de disparo, y el demonio que dispara (4 sprites direccionales y de
+  disparo, más alto que el jugador) con su propia bola de fuego y chispas
+  rojo-naranja.
+- Ajustes en el enemigo que dispara: empieza mirando al jugador, dispara cada
+  1,5 s y no dispara de espaldas; el jugador empieza cada nivel mirando hacia
+  la meta.
+- Dos paquetes de ejemplo nuevos hechos con IA (solo ejemplos, no forman
+  parte del juego original): *Las ruinas* y *El laberinto*, que enseñan
+  las novedades de la 0.7.0 en 7 idiomas. Sustituyen a los de la 0.6.0.
+
+Optimizaciones:
+
+- Arranque más rápido al generar los sonidos provisionales.
+- Comprobación de paquetes más rápida: las texturas se comprueban desde el
+  listado de carpetas en lugar de abrir cada archivo en la Memory Stick.
+
+Bugs solucionados:
+
+- Solucionado el breve parpadeo negro o de fotogramas antiguos que podía
+  salir en una PSP real tras cambiar de paquetes (la lista gráfica
+  `gu_list` va ahora en sus propias líneas de caché de 64 bytes).
+- La barra de vida de un jefe aparece ya en cuanto recibe daño desde
+  lejos, y la del siguiente jefe se muestra al derrotar al primero.
+- Arreglos en la comprobación y lectura de paquetes: una imagen rota con
+  el nombre nuevo vuelve al nombre antiguo del mismo paquete, las carpetas
+  con muchos archivos se ordenan antes de recortar, `config.txt` y
+  `stats.txt` con BOM UTF-8 se leen bien, y los paquetes solo de música o
+  textos ya no salen como vacíos.
+
 ## 0.6.2-alpha
 
 **English**
