@@ -1,8 +1,9 @@
 # platform-shooter for PSP
 
-https://github.com/user-attachments/assets/ffcd165b-9f6e-4fda-a417-be2354bedf0b
 
-**Trailer of 0.6.0-alpha** · **Tráiler de la 0.6.0-alpha**
+https://github.com/user-attachments/assets/82725691-5223-4c89-a853-9029815554c3
+
+**Trailer of 0.7.0-alpha** · **Tráiler de la 0.7.0-alpha**
 
 **English** | [Español](#español)
 
